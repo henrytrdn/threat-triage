@@ -121,7 +121,7 @@ Realistic minimum scope if time is short: URL analyzer + email analyzer + explan
 
 ## Current status
 - [x] Claude Code installed; project folder created; git initialized; venv created
-- [ ] Week 1, step 1: minimal FastAPI app with `POST /scan` (accepts a URL, validates it, returns a job ID) and a pytest test
+- [x] Week 1, step 1: minimal FastAPI app with `POST /scan` (accepts a URL, validates it, returns a job ID) and a pytest test
 
 ## Definition of done for each task
 - Code runs on Windows in the venv.
