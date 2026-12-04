@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+
+# Secrets: API keys live here, never commit
+.env
+
+# Build and test leftovers (regenerated automatically)
+*.egg-info/
+__pycache__/
+.pytest_cache/
+
+# Datasets, samples and trained models: large, and samples may be hostile
+data/
+samples/
+ml/models/
+mlruns/

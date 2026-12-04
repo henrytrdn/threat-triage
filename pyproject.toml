@@ -1,0 +1,32 @@
+# Tells pip how to build/install this project. setuptools is the standard builder.
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "threat-triage"
+version = "0.1.0"
+description = "Defensive phishing and malware triage service"
+requires-python = ">=3.12"
+
+# Libraries the app needs to run. Only what Week 1 step 1 uses; add more as milestones need them.
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",     # the web server that runs the FastAPI app
+    "pydantic-settings>=2.4",      # loads config from .env into typed settings
+]
+
+# Extra tools for development only (not needed to run the service).
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "httpx>=0.27",                 # needed by FastAPI's TestClient to call the API in tests
+]
+
+# Which folders are Python packages. Without this, setuptools gets confused
+# because the project has several top-level folders (app, worker, analyzers, ...).
+[tool.setuptools.packages.find]
+include = ["app*", "worker*", "analyzers*", "scoring*", "ml*", "llm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
