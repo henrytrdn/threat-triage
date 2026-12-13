@@ -14,6 +14,8 @@ dependencies = [
     "fastapi>=0.115",
     "uvicorn[standard]>=0.30",     # the web server that runs the FastAPI app
     "pydantic-settings>=2.4",      # loads config from .env into typed settings
+    "sqlalchemy>=2.0",
+    "psycopg[binary]>=3.2",
 ]
 
 # Extra tools for development only (not needed to run the service).
